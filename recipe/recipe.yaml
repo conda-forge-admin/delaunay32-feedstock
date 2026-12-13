@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.7.0"
+  version: "0.9.1"
 
 package:
   name: delaunay32
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/morishuz/delaunay32/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 48c21daf85f8add91228f8b876a3d508a5f9e328339f44c022884b546b769d56
+  sha256: f365def014c546b9f7d21d0fa5c4f726d88f00ac5e7c80722ef38b5cbdce24a7
 
 build:
   number: 0
